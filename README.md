@@ -2,8 +2,9 @@
 
 A Python command-line project for investigating connectivity problems on macOS.
 
-**Version 0.1** prints a welcome banner and exits. Network diagnostics and
-automated tests are still planned.
+**Version 0.1** prompts for a hostname or IP address, trims surrounding
+whitespace and displays the result. It checks only for empty input.
+It does not validate the address format or send network requests.
 See [development progress](PROGRESS.md) for the current milestone.
 
 ## Run the current version
@@ -21,7 +22,13 @@ python3 main.py
 ====================================
 Welcome to the Network Troubleshooting Toolkit
 Version 0.1
+
+Enter a hostname or IP address: intranet.example.com
+Network target: intranet.example.com
 ```
+
+If you press Enter without typing anything or enter only whitespace, the
+tool prints `Error: Network target cannot be empty.` and exits.
 
 ## The support question
 

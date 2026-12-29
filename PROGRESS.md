@@ -1,6 +1,6 @@
 # Development progress
 
-**Checkpoint** — Phase 2 complete · Next up is Phase 3, Milestone 3.1
+**Checkpoint** — Phase 3 in progress · Milestone 3.1 complete
 
 ## Completed
 
@@ -15,6 +15,12 @@
 - Milestone 2.3 — Ran `python3 main.py` in the project virtual environment
   with Python 3.9.6. The script printed the five-line version 0.1 banner,
   exited successfully and wrote nothing to standard error.
+- Milestone 3.1 — Added a prompt for a network target, trimmed surrounding
+  whitespace and displayed either the cleaned target or an error for empty
+  input. Verified seven cases with Python 3.9.6 in the project virtual
+  environment. A hostname, IPv4 address, `localhost`, padded hostname,
+  empty line, five spaces and `hello world` all produced the expected output
+  and exited with status 0. No network requests were made.
 
 ## Decisions
 
@@ -38,16 +44,15 @@ confirmation before moving on.
 
 ## Remaining work
 
-- Practise input validation, functions and exception handling.
+- Practise functions, conditional logic and exception handling.
 - Implement and test name resolution, connectivity, latency and reporting.
 - Review the code, document verified behaviour and complete the learning assessment.
 
 ## Known issues and next action
 
-No blocking issues. The title has three trailing spaces. Optional style
-cleanup includes removing those spaces and the statement-ending semicolons,
-and adding a final newline to the source file.
+No blocking issues. The banner title and statement endings have been
+cleaned up. Adding a final newline to `main.py` remains optional.
 
-Start Milestone 3.1 in a new chat. Practise variables, strings, user input
-and basic validation by accepting and displaying a network target. Leave
-network requests for later phases.
+Next up is Milestone 3.2 in the current Phase 3 chat, after learner
+confirmation. Practise functions, parameters, return values and conditional
+logic using the target input. Leave network requests for later phases.
