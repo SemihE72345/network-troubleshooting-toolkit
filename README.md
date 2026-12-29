@@ -2,8 +2,26 @@
 
 A Python command-line project for investigating connectivity problems on macOS.
 
-**Status** — Project setup. The diagnostic commands and tests are still to come.
+**Version 0.1** prints a welcome banner and exits. Network diagnostics and
+automated tests are still planned.
 See [development progress](PROGRESS.md) for the current milestone.
+
+## Run the current version
+
+From the project directory on macOS, run the following command with Python 3.
+No third-party packages are required.
+
+```sh
+python3 main.py
+```
+
+```text
+====================================
+   NETWORK TROUBLESHOOTING TOOLKIT
+====================================
+Welcome to the Network Troubleshooting Toolkit
+Version 0.1
+```
 
 ## The support question
 
@@ -31,5 +49,4 @@ The first version will use Python 3, the standard library and the macOS
 network errors and explaining diagnostic results in plain language.
 
 Planned tests will use `unittest`, sample output and simulated failures so
-they can run without depending on a public host. Usage instructions and
-examples will follow once the corresponding checks work.
+they can run without depending on a public host.

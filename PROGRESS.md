@@ -1,6 +1,6 @@
 # Development progress
 
-**Checkpoint** — Phase 2, Milestone 2.2 · Project and repository setup
+**Checkpoint** — Phase 2 complete · Next up is Phase 3, Milestone 3.1
 
 ## Completed
 
@@ -12,12 +12,15 @@
   virtual environment and verified imports of `socket`, `subprocess` and
   `unittest`. Checked that Git excludes local files and generated output.
   Connected the public GitHub repository as `origin`.
+- Milestone 2.3 — Ran `python3 main.py` in the project virtual environment
+  with Python 3.9.6. The script printed the five-line version 0.1 banner,
+  exited successfully and wrote nothing to standard error.
 
 ## Decisions
 
 - Keep the application local to macOS and use the Python standard library.
-- Keep the command-line flow in `main.py`, checks in `diagnostics.py` and
-  automated tests in `tests/`. These are planned files.
+- Keep the command-line flow in `main.py`. Future diagnostic functions will
+  live in `diagnostics.py` and automated tests in `tests/`.
 - Write the application and tests as guided exercises. Use standalone Codex
   for review, documentation and Git maintenance.
 - Keep the virtual environment local and exclude generated files from Git.
@@ -35,13 +38,16 @@ confirmation before moving on.
 
 ## Remaining work
 
-- Finish environment setup and verify a first Python script.
 - Practise input validation, functions and exception handling.
 - Implement and test name resolution, connectivity, latency and reporting.
 - Review the code, document verified behaviour and complete the learning assessment.
 
 ## Known issues and next action
 
-No known setup issues. No application code or tests exist yet. Next, in
-Milestone 2.3, select the local virtual environment in VS Code and verify
-that the learner's first Python script runs from the terminal.
+No blocking issues. The title has three trailing spaces. Optional style
+cleanup includes removing those spaces and the statement-ending semicolons,
+and adding a final newline to the source file.
+
+Start Milestone 3.1 in a new chat. Practise variables, strings, user input
+and basic validation by accepting and displaying a network target. Leave
+network requests for later phases.
