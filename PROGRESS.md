@@ -1,6 +1,6 @@
 # Development progress
 
-**Checkpoint** — Phase 3 in progress · Milestone 3.1 complete
+**Checkpoint** — Phase 3 in progress · Milestone 3.2 complete
 
 ## Completed
 
@@ -21,6 +21,11 @@
   environment. A hostname, IPv4 address, `localhost`, padded hostname,
   empty line, five spaces and `hello world` all produced the expected output
   and exited with status 0. No network requests were made.
+- Milestone 3.2 — Moved whitespace trimming into `process_target(raw)`.
+  The function returns a string. The CLI handles input, checks the returned
+  value and displays the result. All seven regression cases matched the
+  previous version on Python 3.9.6. Five direct calls in the debugger also
+  returned the expected strings before the CLI prompt ran.
 
 ## Decisions
 
@@ -44,15 +49,14 @@ confirmation before moving on.
 
 ## Remaining work
 
-- Practise functions, conditional logic and exception handling.
+- Practise handling expected exceptions.
 - Implement and test name resolution, connectivity, latency and reporting.
 - Review the code, document verified behaviour and complete the learning assessment.
 
 ## Known issues and next action
 
-No blocking issues. The banner title and statement endings have been
-cleaned up. Adding a final newline to `main.py` remains optional.
+No blocking issues. The final newline is now present in `main.py`.
 
-Next up is Milestone 3.2 in the current Phase 3 chat, after learner
-confirmation. Practise functions, parameters, return values and conditional
-logic using the target input. Leave network requests for later phases.
+Next up is Milestone 3.3 in the current Phase 3 chat, after learner
+confirmation. Practise handling expected failures with `try` and `except`.
+Leave network requests for later phases.

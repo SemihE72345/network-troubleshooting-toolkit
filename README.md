@@ -51,6 +51,9 @@ including ICMP filtering. Neither check establishes whether the website works.
 
 ## Development approach
 
+In `main.py`, `process_target(raw)` returns the trimmed string. The CLI
+handles the prompt, checks for an empty result and displays the response.
+
 The first version will use Python 3, the standard library and the macOS
 `ping` utility. The goal is to practise writing small functions, handling
 network errors and explaining diagnostic results in plain language.
