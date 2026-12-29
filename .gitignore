@@ -1,0 +1,21 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS and local editor preferences
+.DS_Store
+.vscode/
+
+# Private settings, credentials and local diagnostic output
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*.log
+reports/
