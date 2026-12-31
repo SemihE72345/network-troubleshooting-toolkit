@@ -30,6 +30,10 @@ Network target: intranet.example.com
 If you press Enter without typing anything or enter only whitespace, the
 tool prints `Error: Network target cannot be empty.` and exits.
 
+At the prompt, press **Ctrl+C** to cancel or **Ctrl+D** on an empty line
+to end input. In either case the tool explains why it stopped and exits
+without processing a target or displaying a traceback.
+
 ## The support question
 
 An employee can browse other websites but can't open the company intranet.
@@ -54,7 +58,7 @@ including ICMP filtering. Neither check establishes whether the website works.
 In `main.py`, `process_target(raw)` returns the trimmed string. The CLI
 handles the prompt, checks for an empty result and displays the response.
 
-The first version will use Python 3, the standard library and the macOS
+Planned diagnostics will use Python's standard library and the macOS
 `ping` utility. The goal is to practise writing small functions, handling
 network errors and explaining diagnostic results in plain language.
 

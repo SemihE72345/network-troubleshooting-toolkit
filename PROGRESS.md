@@ -1,6 +1,6 @@
 # Development progress
 
-**Checkpoint** — Phase 3 in progress · Milestone 3.2 complete
+**Checkpoint** — Phase 3 complete · Next up is Phase 4, Milestone 4.1
 
 ## Completed
 
@@ -26,6 +26,13 @@
   value and displays the result. All seven regression cases matched the
   previous version on Python 3.9.6. Five direct calls in the debugger also
   returned the expected strings before the CLI prompt ran.
+- Milestone 3.3 — Handled `KeyboardInterrupt` and `EOFError` around
+  `input()`. The `try` statement's `else` block runs target processing and
+  validation only after the prompt returns a string. All nine cases passed
+  on Python 3.9.6. The seven earlier cases matched Milestone 3.2, and
+  Ctrl+C and Ctrl+D each produced one message and exited with status 0
+  without a traceback. Redirecting input from `/dev/null` also confirmed
+  the end-of-file path.
 
 ## Decisions
 
@@ -49,14 +56,15 @@ confirmation before moving on.
 
 ## Remaining work
 
-- Practise handling expected exceptions.
 - Implement and test name resolution, connectivity, latency and reporting.
 - Review the code, document verified behaviour and complete the learning assessment.
 
 ## Known issues and next action
 
-No blocking issues. The final newline is now present in `main.py`.
+No blocking issues. Version 0.1 checks only for empty input and sends no
+network requests. Importing `main.py` runs the interactive prompt, so keep
+reusable diagnostic functions in `diagnostics.py` when Phase 4 begins.
 
-Next up is Milestone 3.3 in the current Phase 3 chat, after learner
-confirmation. Practise handling expected failures with `try` and `except`.
-Leave network requests for later phases.
+Start Phase 4 in a new chat. Use Python's `socket` module for hostname
+resolution, report lookup errors and skip lookups for numeric IP addresses.
+Leave connectivity and response-time checks for later phases.
