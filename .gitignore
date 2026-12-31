@@ -6,6 +6,9 @@ __pycache__/
 .coverage
 htmlcov/
 
+# Local hostname resolution exercise
+/resolution_practice.py
+
 # macOS and local editor preferences
 .DS_Store
 .vscode/

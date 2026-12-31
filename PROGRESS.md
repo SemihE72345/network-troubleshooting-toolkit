@@ -1,6 +1,6 @@
 # Development progress
 
-**Checkpoint** — Phase 3 complete · Next up is Phase 4, Milestone 4.1
+**Checkpoint** — Milestone 4.1 complete · Next up is Milestone 4.2
 
 ## Completed
 
@@ -33,6 +33,11 @@
   Ctrl+C and Ctrl+D each produced one message and exited with status 0
   without a traceback. Redirecting input from `/dev/null` also confirmed
   the end-of-file path.
+- Milestone 4.1 — Verified IPv4 name resolution in a separate local exercise
+  using Python 3.9.6 and `socket.gethostbyname()`. The macOS system resolver
+  returned one IPv4 address as a string for each of `google.com`, `github.com`
+  and `localhost`. All nine CLI regression checks passed. The exercise is
+  separate from version 0.1 and is excluded from the repository.
 
 ## Decisions
 
@@ -62,9 +67,9 @@ confirmation before moving on.
 ## Known issues and next action
 
 No blocking issues. Version 0.1 checks only for empty input and sends no
-network requests. Importing `main.py` runs the interactive prompt, so keep
-reusable diagnostic functions in `diagnostics.py` when Phase 4 begins.
+network requests. Importing `main.py` runs the interactive prompt.
 
-Start Phase 4 in a new chat. Use Python's `socket` module for hostname
-resolution, report lookup errors and skip lookups for numeric IP addresses.
-Leave connectivity and response-time checks for later phases.
+Milestone 4.2 will cover reusable hostname resolution in `diagnostics.py`
+and integration with `main.py`. Review IPv4 and IPv6 support before choosing
+the resolver function. Milestone 4.3 will cover lookup errors and skipping
+resolution for numeric IP addresses.
